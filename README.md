@@ -1,7 +1,7 @@
 # skillissues
 Your AI has skill issues? Mine doesn't.
 
-These are the agent skills I actually use day to day with OpenCode and Claude Code. Each skill is a folder with a `SKILL.md`.
+These are the agent skills I actually use day to day with OpenCode, Cursor and Pi. Each skill is a folder with a `SKILL.md`.
 
 It's a personal collection. Some of these I wrote myself. Others I found in other people's skill repos, liked, and pulled in here so everything I use lives in one place. Those skills belong to their original authors, and they're credited below.
 
